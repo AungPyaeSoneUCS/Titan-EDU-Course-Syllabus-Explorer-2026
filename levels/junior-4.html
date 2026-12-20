@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Junior 4 — Titan EDU Syllabus</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    };
+  </script>
+  <style>
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    @media print {
+      .no-print { display: none !important; }
+      .day-card { break-inside: avoid; box-shadow: none !important; }
+      body { background: white !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white sticky top-0 z-30 shadow-lg no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <a href="../index.html" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors shrink-0" title="Back to Course Explorer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+          </a>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2 flex-wrap">
+              <h1 class="text-lg sm:text-xl font-bold tracking-tight truncate">Junior 4</h1>
+              <span class="text-[11px] font-medium bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 px-2 py-0.5 rounded-full">Day-by-Day Detail</span>
+            </div>
+            <p class="text-xs text-slate-300">Titan EDU · Syllabus extracted from Excel source</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <select onchange="if(this.value) location.href=this.value" class="bg-white/10 border border-white/20 text-white text-sm rounded-lg px-3 py-2 outline-none cursor-pointer max-w-[220px]">
+            <option value="" class="text-slate-900">Jump to level...</option>
+            <option value="junior-1.html">Junior 1</option><option value="junior-2.html">Junior 2</option><option value="junior-3.html">Junior 3</option><option value="junior-4.html" selected>Junior 4</option><option value="senior-foundation.html">Senior Foundation</option><option value="special-senior-foundation.html">Special Senior Foundation</option><option value="senior-1.html">Senior 1</option><option value="senior-2.html">Senior 2</option><option value="senior-3.html">Senior 3</option><option value="senior-4.html">Senior 4</option><option value="master-foundation.html">Master Foundation</option><option value="master-1.html">Master 1</option><option value="master-2.html">Master 2</option><option value="master-3.html">Master 3</option><option value="master-4.html">Master 4</option><option value="preig.html">PreIG</option>
+          </select>
+          <button onclick="window.print()" class="p-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors" title="Print">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- Level summary -->
+    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+      <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap mb-2">
+            <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold border bg-amber-100 text-amber-800 border-amber-200">Junior 4</span>
+            <span class="text-xs text-slate-400">Source: Syllabus-update_rev7.xlsx</span>
+          </div>
+          <p class="text-sm text-slate-600 max-w-3xl">Detailed day-by-day lesson plan for the <span class="font-semibold text-slate-800">Junior 4</span> level. Each day lists the lesson activities, tools, and materials used in class.</p>
+          
+        </div>
+        <div class="grid grid-cols-3 gap-2 sm:gap-3 shrink-0">
+          <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-center">
+            <div class="text-lg font-bold text-slate-900">24</div>
+            <div class="text-[10px] uppercase tracking-wide text-slate-500 font-medium">Days</div>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-center">
+            <div class="text-lg font-bold text-slate-900">62</div>
+            <div class="text-[10px] uppercase tracking-wide text-slate-500 font-medium">Items</div>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-center">
+            <div class="text-lg font-bold text-emerald-600">✓</div>
+            <div class="text-[10px] uppercase tracking-wide text-slate-500 font-medium">Excel</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- Day jump -->
+    
+    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 no-print">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <h2 class="text-sm font-semibold text-slate-800">Jump to day</h2>
+        <span class="text-xs text-slate-400">24 days</span>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <a href="#day-1" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">1</a><a href="#day-2" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">2</a><a href="#day-3" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">3</a><a href="#day-4" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">4</a><a href="#day-5" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">5</a><a href="#day-6" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">6</a><a href="#day-7" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">7</a><a href="#day-8" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">8</a><a href="#day-9" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">9</a><a href="#day-10" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">10</a><a href="#day-11" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">11</a><a href="#day-12" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">12</a><a href="#day-13" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">13</a><a href="#day-14" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">14</a><a href="#day-15" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">15</a><a href="#day-16" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">16</a><a href="#day-17" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">17</a><a href="#day-18" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">18</a><a href="#day-19" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">19</a><a href="#day-20" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">20</a><a href="#day-21" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">21</a><a href="#day-22" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">22</a><a href="#day-23" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">23</a><a href="#day-24" class="day-pill inline-flex items-center justify-center min-w-[2.25rem] h-9 px-2 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">24</a>
+      </div>
+    </section>
+
+    <!-- Day cards -->
+    <div class="space-y-4">
+      
+        <section id="day-1" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">1</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 1</h2>
+                <p class="text-xs text-slate-500">4 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#1</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision :</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-medium border border-emerald-100 mr-1 mb-1">📘 Card Robot</span><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 text-[11px] font-medium border border-amber-100 mr-1 mb-1">📚 29 to Math</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Alpha A and B : potentiometer , mic , tilt and ultrasonic sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-medium border border-emerald-100 mr-1 mb-1">📘 Alpha B</span><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 text-[11px] font-medium border border-amber-100 mr-1 mb-1">📚 11 to 16</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Card Robot : Looping , function and condition</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-medium border border-emerald-100 mr-1 mb-1">📘 Pictoblox, Microbit</span><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 text-[11px] font-medium border border-amber-100 mr-1 mb-1">📚 Book 3 44-50</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercises</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-medium border border-emerald-100 mr-1 mb-1">📘 Teachable Machine</span></div>
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-2" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">2</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 2</h2>
+                <p class="text-xs text-slate-500">5 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#2</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Password Power-Up (Code.org Course D : lesson 1)</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Code.org</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Graph Paper Programming (Code.org Course D : lesson 2)</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Introduction to Online Puzzles (Code.org Course D : lesson 3)</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Debugging with Laurel (Code.org Course D : lesson 4)</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Sequencing in Music Lab(Code.org Course D : lesson 5)</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-3" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">3</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 3</h2>
+                <p class="text-xs text-slate-500">2 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#3</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Book 3 :Lesson 41-43</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Pictoblox</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Code.org Course D  : lesson 6 - 7</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 code.org</span></div>
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-4" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">4</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 4</h2>
+                <p class="text-xs text-slate-500">2 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#4</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Card Robot : Lesson 29 ( 2 ways route and Go back start area )</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Card Robot</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Card Robot : Lesson 30 ( 3 ways route and  custom two maps include looping , condition and function )</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-5" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">5</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 5</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#5</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Tilt sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Helicopter</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-6" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">6</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 6</h2>
+                <p class="text-xs text-slate-500">4 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#6</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Build Structure : Sammy</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Card Robot</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Build Structure : Granny Smith</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Build Structure : Jiggly</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Build Structure : Nana</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-7" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">7</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 7</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#7</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Ultrasonic sensor and Potentiometer sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Rickshaw</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-8" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">8</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 8</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#8</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Math Lesson Mode ( Card Robot PDF : page 56)</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Card Robot</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Math 1 , Math 2</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Custom map : 2 x 5</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-9" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">9</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 9</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#9</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Mic sensor and Potentiometer sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Rocket Car</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-10" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">10</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 10</h2>
+                <p class="text-xs text-slate-500">2 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#10</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">AI Into</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">AI for Ocean Lesson 1 to 8</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Code.org</span></div>
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-11" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">11</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 11</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#11</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Potentiometer sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Rotating Airplane</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-12" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">12</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 12</h2>
+                <p class="text-xs text-slate-500">4 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#12</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Assignment : Ask age in their family</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Card Robot</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Counting the side of the shapes</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Paper Exercise</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Queue by age</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Math 3</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Card Robot</span></div>
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-13" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">13</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 13</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#13</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Potentiometer sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Wire Control Car</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-14" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">14</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 14</h2>
+                <p class="text-xs text-slate-500">1 item</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#14</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Code.org Course D  : lesson 8 , 9,10 ,11,12,13</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Pictoblox</span></div>
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-15" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">15</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 15</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#15</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Mic sensor and Tilt sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Catapult Pistol</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-16" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">16</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 16</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#16</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Find Cubes adding up to  a variable</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Card Robot</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Math 4</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Custom Maps : 3 and random 5 numbers</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-17" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">17</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 17</h2>
+                <p class="text-xs text-slate-500">1 item</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#17</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Code.org Course D  : lesson 14 to 19</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-18" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">18</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 18</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#18</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Ultrasonic sensor,Tilt sensor and Potentiometer sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Gear Shifting Car or Big Pendulum</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-19" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">19</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 19</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#19</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Lesson 12: Capstone Project</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Pictoblox,Teachable Machine</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Book 3 : Lesson 50</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Teachable Machine Ecerciese</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-20" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">20</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 20</h2>
+                <p class="text-xs text-slate-500">3 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#20</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Revision : Ultrasonic sensor,Mic sensor and Potentiometer sensor</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Oscillating Fan</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Exercise : Demonstrate it.</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-21" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">21</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 21</h2>
+                <p class="text-xs text-slate-500">4 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#21</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Give Exercise : Card Robot Lesson 21 to 28 Summary (Example : Sequence ,Move forward, left , right , number , looping , wait card , Function , gear card , sound , light Math lesson )</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Card Robot</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Give Exercise : Alpha B Lesson 11 to 20 Summary (Example : Controller , sensor , motor, gear , program card about)</div>
+          <div class="mt-1.5 flex flex-wrap"><span class="inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-medium border border-indigo-100 mr-1 mb-1">🔧 Alpha B</span></div>
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">(Check how much your students learned in this lessons.)</div>
+          
+        </div>
+      </li>
+      <li class="flex items-start gap-3 py-2 border-b border-slate-100 last:border-0">
+        <span class="w-6 h-6 rounded-full bg-slate-50 text-slate-300 text-[10px] flex items-center justify-center shrink-0 mt-0.5">•</span>
+        <div class="min-w-0 flex-1">
+          <div class="text-sm text-slate-800 leading-relaxed">Day 22 -24</div>
+          
+        </div>
+      </li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-22" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">22</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 22</h2>
+                <p class="text-xs text-slate-500">0 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#22</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              <li class="py-3 text-sm text-slate-400 italic">No lesson details listed for this day.</li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-23" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">23</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 23</h2>
+                <p class="text-xs text-slate-500">0 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#23</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              <li class="py-3 text-sm text-slate-400 italic">No lesson details listed for this day.</li>
+            </ul>
+          </div>
+        </section>
+        <section id="day-24" class="day-card scroll-mt-28 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-100 bg-slate-50/70">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 text-white text-sm font-bold shadow-sm">24</span>
+              <div>
+                <h2 class="text-base font-semibold text-slate-900">Day 24</h2>
+                <p class="text-xs text-slate-500">0 items</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-medium text-slate-400">#24</span>
+          </div>
+          <div class="px-5 py-3">
+            
+            <ul class="divide-y-0">
+              <li class="py-3 text-sm text-slate-400 italic">No lesson details listed for this day.</li>
+            </ul>
+          </div>
+        </section>
+    </div>
+
+    <!-- Prev/Next -->
+    <nav class="flex items-center justify-between gap-3 pt-2 no-print">
+      <a href="junior-3.html" class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 hover:border-indigo-300 hover:text-indigo-700 transition-colors"><span>←</span><span class="hidden sm:inline">Junior 3</span><span class="sm:hidden">Previous</span></a>
+      <a href="../index.html" class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700 transition-colors shadow-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        Main Explorer
+      </a>
+      <a href="senior-foundation.html" class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-white border border-slate-200 text-sm text-slate-700 hover:border-indigo-300 hover:text-indigo-700 transition-colors"><span class="hidden sm:inline">Senior Foundation</span><span class="sm:hidden">Next</span><span>→</span></a>
+    </nav>
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-4 sm:px-6 py-8 text-center text-xs text-slate-400 no-print">
+    <p>Titan EDU · Junior 4 · Day-by-day detail page · Generated from Syllabus-update_rev7.xlsx</p>
+  </footer>
+
+</body>
+</html>
