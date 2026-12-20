@@ -1,15 +1,29 @@
-# Junior 3
+<div align="center">
 
-Day-by-day syllabus detail for **Junior 3** (Titan EDU).
+# ✨ Junior 3
 
-- Source: `Syllabus-update_rev7.xlsx`
-- Days: **24** (Day 1–Day 24)
-- Lesson items: **60**
-- Web page: [junior-3.html](junior-3.html)
+**Titan EDU · Day-by-Day Syllabus**
 
-## Day-by-Day Plan
+`Day 1–Day 24` · `60 lesson items` · `Excel → Web + Markdown`
 
-### Day 1
+[🌐 Web Page](junior-3.html) · [🗂️ All Levels](README.md) · [🏠 Main Explorer](../index.html)
+
+</div>
+
+---
+
+## 📌 Course Snapshot
+
+- **Level:** Junior 3
+- **Source:** `Syllabus-update_rev7.xlsx`
+- **Days covered:** **24** (Day 1–Day 24)
+- **Lesson items:** **60**
+
+---
+
+## 📅 Day-by-Day Plan
+
+### 🗓️ Day 1
 
 - Revision : the sequences , loops, functions and events  
   Type: Card Robot | Total: 21 to 28
@@ -18,16 +32,16 @@ Day-by-day syllabus detail for **Junior 3** (Titan EDU).
 2. Function and Loop Custom Maps, minimum 5  
   Type: Pictoblox | Total: Book 2 :36-40,Book 3: 1-4
 
-### Day 2
+### 🗓️ Day 2
 
-> Code.org
+> 💡 Code.org
 
 1. Build Structure Cat in need of rescue  
   Tool: Card Robot
 2. Card Robot : Lesson 21 ( 2 ways route and Go back start area)
 3. Card Robot : Lesson 22 ( 2 ways route and Go back start area)
 
-### Day 3
+### 🗓️ Day 3
 
 - Build Structure Bird in need of rescue  
   Tool: Card Robot
@@ -35,7 +49,7 @@ Day-by-day syllabus detail for **Junior 3** (Titan EDU).
 2. Card Robot : Lesson 24 ( 2 ways route and Go back home)
 - Collaboration 2 Teams
 
-### Day 4
+### 🗓️ Day 4
 
 - Explain : Potentiometer sensor  
   Tool: Alpha B
@@ -43,34 +57,34 @@ Day-by-day syllabus detail for **Junior 3** (Titan EDU).
 - Exercise : Demonstrate it.
 - Code.org Course C : lesson 1 - 3
 
-### Day 5
+### 🗓️ Day 5
 
 - Explain : Mic sensor , Loop , Motor and Display  
   Tool: Alpha B
 1. Cheerleader
 - Exercise : Demonstrate it.
 
-### Day 6
+### 🗓️ Day 6
 
 2. Revision Exercises 36-38
 - Code.org Course C : lesson 4 - 6
 
-### Day 7
+### 🗓️ Day 7
 
 1. Explain : Tilt Sensor  
   Tool: Alpha B
 2. Swimmer (Structure)
 - Exercise : Demonstrate it.
 
-### Day 8
+### 🗓️ Day 8
 
 1. Exercise : Demonstrate it. (Program)  
   Tool: Alpha B
 2. Code.org Course C : lesson 7 - 10
 
-### Day 9
+### 🗓️ Day 9
 
-> 2025-07-20 00:00:00
+> 💡 2025-07-20 00:00:00
 
 1. Revision : the sequences , loops, functions and events  
   Tool: Card Robot
@@ -79,9 +93,9 @@ Day-by-day syllabus detail for **Junior 3** (Titan EDU).
 4. Build Structure Factory Screwdriver Machine
 - Remark : ဒီstructureက စာသင်ချိန် ၂ပတ်စာယူတဲ့အတွက် structure မဖျတ်မိဖို့ အရေးကြီးပါသည်။
 
-### Day 10
+### 🗓️ Day 10
 
-> 2025-07-24 00:00:00
+> 💡 2025-07-24 00:00:00
 
 1. Build Structure Factory Delivery Machine  
   Tool: Card Robot
@@ -89,66 +103,66 @@ Day-by-day syllabus detail for **Junior 3** (Titan EDU).
 3. Build Structure Factory Helper Bots
 4. Build Structure Factory Products
 
-### Day 11
+### 🗓️ Day 11
 
 1. Card Robot : Lesson 25 ( 2 ways route and custom two maps include looping and function )  
   Tool: Card Robot
 2. Card Robot : Lesson 26 ( 3 ways route and custom two maps include looping , condition and function )
 
-### Day 12
+### 🗓️ Day 12
 
 1. Card Robot : Lesson 27 ( 3 ways route and custom two maps include looping , condition and function )  
   Tool: Card Robot
 2. Card Robot : Lesson 28 ( 3 ways route and custom two maps include looping , condition and function )
 
-### Day 13
+### 🗓️ Day 13
 
 - Pastry maker  
   Tool: Alpha B
 - Explain : Ultrasonic Sensor
 - Exercise : Demonstrate it.
 
-### Day 14
+### 🗓️ Day 14
 
 1. Book 2 & 3 :39-40,42,44-50  
   Tool: Pictoblox
 2. Pictoblox Custom Own Exercises
 
-### Day 15
+### 🗓️ Day 15
 
 1. Revision : Tilt sensor and Potentiometer sensor
 2. Inchworm or Magic Dragon
 - Exercise : Demonstrate it.
 
-### Day 16
+### 🗓️ Day 16
 
 1. Code.org Course C : lesson 11 - 17
 
-### Day 17
+### 🗓️ Day 17
 
 - Revision : Tilt sensor and Ultrasonic sensor  
   Tool: Alpha B
 - Hopping Rabbit
 - Exercise : Demonstrate it.
 
-### Day 18
+### 🗓️ Day 18
 
-> 2025-08-22 00:00:00
+> 💡 2025-08-22 00:00:00
 
 - Running Bull (Structure)  
   Tool: Alpha B
 - Demonstrate (Program)
 
-### Day 19
+### 🗓️ Day 19
 
-> 2025-08-24 00:00:00
+> 💡 2025-08-24 00:00:00
 
 1. Revision : Tilt sensor , Mic sensor and Ultrasonic sensor  
   Tool: Alpha B
 2. Motocycle
 3. Exercise : Demonstrate it.
 
-### Day 20
+### 🗓️ Day 20
 
 1. Bookc3: 43 Project  
   Tool: Pictox Blox
@@ -161,25 +175,27 @@ Day-by-day syllabus detail for **Junior 3** (Titan EDU).
   Tool: Day 21-24
 - Project Pracitce And Course Summary
 
-### Day 21
+### 🗓️ Day 21
 
 - _No lesson details listed in the Excel source for this day._
 
-### Day 22
+### 🗓️ Day 22
 
 - _No lesson details listed in the Excel source for this day._
 
-### Day 23
+### 🗓️ Day 23
 
 - _No lesson details listed in the Excel source for this day._
 
-### Day 24
+### 🗓️ Day 24
 
 - _No lesson details listed in the Excel source for this day._
 
-## Navigation
+---
 
-- Previous: [Junior 2](junior-2.md)
-- Next: [Junior 4](junior-4.md)
-- [All Levels](README.md)
-- [Main Course Explorer](../index.html)
+## 🧭 Navigation
+
+- ⬅️ Previous: [Junior 2](junior-2.md)
+- ➡️ Next: [Junior 4](junior-4.md)
+- 🗂️ [All Levels](README.md)
+- 🏠 [Main Course Explorer](../index.html)
