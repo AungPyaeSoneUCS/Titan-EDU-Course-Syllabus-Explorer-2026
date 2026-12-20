@@ -671,6 +671,197 @@ def index_page(all_levels_info):
 </html>"""
 
 
+def md_linkify(text):
+    if not text:
+        return ""
+    # convert URLs to markdown links
+    parts = re.split(r'(https?://[^\s,\)]+)', text)
+    out = []
+    for p in parts:
+        if re.match(r'https?://[^\s,\)]+', p):
+            url = p.rstrip('.,;')
+            trail = p[len(url):]
+            label = url
+            if len(label) > 60:
+                label = label[:57] + '...'
+            out.append(f'[{label}]({url}){trail}')
+        else:
+            out.append(p)
+    return ''.join(out)
+
+
+def render_item_md(item):
+    no = item.get("no", "")
+    title = item.get("title", "")
+    tool = item.get("tool", "")
+    typ = item.get("type", "")
+    total = item.get("total", "")
+    extras = item.get("extras", [])
+
+    prefix = f"{no}. " if no and re.match(r'^\d+$', str(no).strip()) else "- "
+    line = f"{prefix}{md_linkify(title)}"
+    details = []
+    if tool and not is_day_label(tool):
+        details.append(f"Tool: {md_linkify(tool)}")
+    if typ and not is_day_label(typ):
+        details.append(f"Type: {md_linkify(typ)}")
+    if total and not is_day_label(total):
+        details.append(f"Total: {md_linkify(total)}")
+    for ex in extras:
+        v = ex.get("value", "")
+        if v and not is_day_label(v):
+            details.append(md_linkify(v))
+    if details:
+        line += "  \n  " + " | ".join(details)
+    return line
+
+
+def level_readme_md(name, data, prev_name, next_name, all_names):
+    meta = gather_meta(data["meta"], data["headers"])
+    days = data["days"]
+    total_days = len([d for d in days if d["day"] > 0])
+    total_items = sum(len(d["items"]) for d in days)
+
+    lines = []
+    lines.append(f"# {name}")
+    lines.append("")
+    lines.append(f"Day-by-day syllabus detail for **{name}** (Titan EDU).")
+    lines.append("")
+    lines.append(f"- Source: `Syllabus-update_rev7.xlsx`")
+    lines.append(f"- Days: **{total_days}** (Day 1–Day 24)")
+    lines.append(f"- Lesson items: **{total_items}**")
+    lines.append(f"- Web page: [{slugify(name)}.html]({slugify(name)}.html)")
+    lines.append("")
+
+    if meta["types"] or meta["tools"] or meta["totals"]:
+        lines.append("## Course Summary")
+        lines.append("")
+        if meta["types"]:
+            lines.append("- **Types:** " + ", ".join(meta["types"]))
+        if meta["tools"]:
+            lines.append("- **Tools:** " + ", ".join(meta["tools"]))
+        if meta["totals"]:
+            lines.append("- **Total lessons (from source):** " + ", ".join(meta["totals"]))
+        lines.append("")
+
+    lines.append("## Day-by-Day Plan")
+    lines.append("")
+    for d in days:
+        lines.append(f"### Day {d['day']}")
+        lines.append("")
+        if d.get("notes"):
+            for n in d["notes"]:
+                lines.append(f"> {md_linkify(n.get('value',''))}")
+            lines.append("")
+        if d["items"]:
+            for it in d["items"]:
+                lines.append(render_item_md(it))
+            lines.append("")
+        else:
+            lines.append("- _No lesson details listed in the Excel source for this day._")
+            lines.append("")
+
+    # navigation
+    lines.append("## Navigation")
+    lines.append("")
+    nav = []
+    if prev_name:
+        nav.append(f"- Previous: [{prev_name}]({slugify(prev_name)}.md)")
+    if next_name:
+        nav.append(f"- Next: [{next_name}]({slugify(next_name)}.md)")
+    nav.append("- [All Levels](README.md)")
+    nav.append("- [Main Course Explorer](../index.html)")
+    lines.extend(nav)
+    lines.append("")
+    return "\n".join(lines)
+
+
+def levels_index_md(all_levels_info):
+    lines = []
+    lines.append("# Titan EDU Level Syllabi")
+    lines.append("")
+    lines.append("Day-by-day syllabus pages for each level, extracted from `Syllabus-update_rev7.xlsx`.")
+    lines.append("")
+    lines.append("| Level | Days | Items | Types / Tools (summary) | Detail Page | Markdown |")
+    lines.append("|---|---:|---:|---|---|---|")
+    for info in all_levels_info:
+        name = info["name"]
+        slug = slugify(name)
+        meta = info["meta"]
+        summary_parts = []
+        summary_parts.extend(meta.get("types", [])[:2])
+        summary_parts.extend(meta.get("tools", [])[:3])
+        summary = ", ".join(summary_parts) if summary_parts else "-"
+        summary = summary.replace("|", "\\|")
+        lines.append(f"| {name} | {info['days']} | {info['items']} | {summary} | [Open]({slug}.html) | [README]({slug}.md) |")
+    lines.append("")
+    lines.append("## Notes")
+    lines.append("")
+    lines.append("- Each level page shows **Day 1–Day 24** as separate sections (no compounded day ranges).")
+    lines.append("- Empty days mean no lesson detail was listed for that day in the Excel source.")
+    lines.append("- Source of truth: `../Syllabus-update_rev7.xlsx`")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def root_readme_md(all_levels_info):
+    lines = []
+    lines.append("# Titan EDU Course Syllabus Explorer (2026)")
+    lines.append("")
+    lines.append("Interactive web syllabus explorer for Titan EDU, with per-level day-by-day lesson details extracted from the Excel syllabus.")
+    lines.append("")
+    lines.append("## What's Included")
+    lines.append("")
+    lines.append("- `index.html` — Main interactive Course Explorer / Curriculum Overview web app.")
+    lines.append("- `levels/` — Per-level day-by-day detail pages (one file per level).")
+    lines.append("- `Syllabus-update_rev7.xlsx` — Source syllabus spreadsheet.")
+    lines.append("- `generate_level_pages.py` — Script to regenerate level pages/data from Excel.")
+    lines.append("- `levels/syllabus-data.json` — Extracted structured syllabus data.")
+    lines.append("")
+    lines.append("## Levels (All Courses)")
+    lines.append("")
+    lines.append("| Level | Days | Items | Summary | Web Page | Level README |")
+    lines.append("|---|---:|---:|---|---|---|")
+    for info in all_levels_info:
+        name = info["name"]
+        slug = slugify(name)
+        meta = info["meta"]
+        summary_parts = []
+        summary_parts.extend(meta.get("types", [])[:2])
+        summary_parts.extend(meta.get("tools", [])[:2])
+        summary = ", ".join(summary_parts) if summary_parts else "-"
+        summary = summary.replace("|", "\\|")
+        lines.append(f"| {name} | {info['days']} | {info['items']} | {summary} | [levels/{slug}.html](levels/{slug}.html) | [levels/{slug}.md](levels/{slug}.md) |")
+    lines.append("")
+    lines.append("## How to Use")
+    lines.append("")
+    lines.append("1. Open `index.html` for the main Course Explorer.")
+    lines.append("2. Click **Day Detail Pages** (or open `levels/index.html`) to browse per-level day-by-day pages.")
+    lines.append("3. Open any `levels/<level>.md` file on GitHub for a markdown view of that level.")
+    lines.append("")
+    lines.append("## Regenerate From Excel")
+    lines.append("")
+    lines.append("When `Syllabus-update_rev7.xlsx` is updated, regenerate the level pages/data:")
+    lines.append("")
+    lines.append("```powershell")
+    lines.append("py -3 -m pip install openpyxl")
+    lines.append("py -3 generate_level_pages.py")
+    lines.append("```")
+    lines.append("")
+    lines.append("This regenerates:")
+    lines.append("- `levels/*.html`")
+    lines.append("- `levels/*.md`")
+    lines.append("- `levels/README.md`")
+    lines.append("- `levels/syllabus-data.json`")
+    lines.append("")
+    lines.append("## Notes")
+    lines.append("")
+    lines.append("- Each level is shown as **Day 1–Day 24** (separate sections, no compounded day ranges).")
+    lines.append("- Some source rows in Excel contain typos/format variations; the generator preserves the source content.")
+    lines.append("")
+    return "\n".join(lines)
+
+
 def main():
     wb = load_workbook(WB_PATH)
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -693,16 +884,35 @@ def main():
         out_path = os.path.join(OUT_DIR, slugify(name) + ".html")
         with open(out_path, "w", encoding="utf-8") as f:
             f.write(html_out)
+
+        # per-level markdown README
+        md_out = level_readme_md(name, data, prev_name, next_name, available)
+        md_path = os.path.join(OUT_DIR, slugify(name) + ".md")
+        with open(md_path, "w", encoding="utf-8") as f:
+            f.write(md_out)
+
         days_count = len([d for d in data["days"] if d["day"] > 0])
         items_count = sum(len(d["items"]) for d in data["days"])
         all_levels_info.append({"name": name, "days": days_count, "items": items_count, "meta": meta})
-        print(f"wrote {out_path} ({days_count} days, {items_count} items)")
+        print(f"wrote {out_path} ({days_count} days, {items_count} items) + md")
 
     # Generate index
     idx = index_page(all_levels_info)
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(idx)
     print(f"wrote {os.path.join(OUT_DIR, 'index.html')}")
+
+    # levels README
+    levels_md = levels_index_md(all_levels_info)
+    with open(os.path.join(OUT_DIR, "README.md"), "w", encoding="utf-8") as f:
+        f.write(levels_md)
+    print(f"wrote {os.path.join(OUT_DIR, 'README.md')}")
+
+    # root README
+    root_md = root_readme_md(all_levels_info)
+    with open("README.md", "w", encoding="utf-8") as f:
+        f.write(root_md)
+    print("wrote README.md")
 
     # also write a json dump for reference
     dump = {}
