@@ -1,4 +1,4 @@
-# Titan EDU Course Syllabus Explorer (2026)
+﻿# Titan EDU Course Syllabus Explorer (2026)
 
 Interactive web syllabus explorer for Titan EDU, with per-level day-by-day lesson details extracted from the Excel syllabus.
 
@@ -36,6 +36,21 @@ Interactive web syllabus explorer for Titan EDU, with per-level day-by-day lesso
 1. Open `index.html` for the main Course Explorer.
 2. Click **Day Detail Pages** (or open `levels/index.html`) to browse per-level day-by-day pages.
 3. Open any `levels/<level>.md` file on GitHub for a markdown view of that level.
+
+## Project Structure
+
+```text
+.
+├── index.html                  # Main interactive syllabus explorer
+├── Syllabus-update_rev7.xlsx   # Excel source data
+├── generate_level_pages.py     # Regenerates HTML/Markdown/JSON from Excel
+└── levels/
+    ├── index.html              # Level detail landing page
+    ├── README.md               # Level index (Markdown)
+    ├── syllabus-data.json      # Extracted structured data
+    ├── <level>.html            # Per-level day-by-day web page
+    └── <level>.md              # Per-level day-by-day Markdown README
+```
 
 ## Regenerate From Excel
 
