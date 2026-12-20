@@ -1,4 +1,4 @@
-﻿# Titan EDU Course Syllabus Explorer (2026)
+# Titan EDU Course Syllabus Explorer (2026)
 
 Interactive web syllabus explorer for Titan EDU, with per-level day-by-day lesson details extracted from the Excel syllabus.
 
