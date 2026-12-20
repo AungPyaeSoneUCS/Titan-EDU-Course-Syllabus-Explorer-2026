@@ -1,3 +1,5 @@
+"""Generate Titan EDU per-level syllabus pages (HTML + Markdown + JSON) from the Excel source."""
+
 import re, os, html, json
 from openpyxl import load_workbook
 
@@ -839,6 +841,21 @@ def root_readme_md(all_levels_info):
     lines.append("2. Click **Day Detail Pages** (or open `levels/index.html`) to browse per-level day-by-day pages.")
     lines.append("3. Open any `levels/<level>.md` file on GitHub for a markdown view of that level.")
     lines.append("")
+    lines.append("## Project Structure")
+    lines.append("")
+    lines.append("```text")
+    lines.append(".")
+    lines.append("├── index.html                  # Main interactive syllabus explorer")
+    lines.append("├── Syllabus-update_rev7.xlsx   # Excel source data")
+    lines.append("├── generate_level_pages.py     # Regenerates HTML/Markdown/JSON from Excel")
+    lines.append("└── levels/")
+    lines.append("    ├── index.html              # Level detail landing page")
+    lines.append("    ├── README.md               # Level index (Markdown)")
+    lines.append("    ├── syllabus-data.json      # Extracted structured data")
+    lines.append("    ├── <level>.html            # Per-level day-by-day web page")
+    lines.append("    └── <level>.md              # Per-level day-by-day Markdown README")
+    lines.append("```")
+    lines.append("")
     lines.append("## Regenerate From Excel")
     lines.append("")
     lines.append("When `Syllabus-update_rev7.xlsx` is updated, regenerate the level pages/data:")
@@ -921,6 +938,7 @@ def main():
     with open(os.path.join(OUT_DIR, "syllabus-data.json"), "w", encoding="utf-8") as f:
         json.dump(dump, f, ensure_ascii=False, indent=2)
     print(f"wrote {os.path.join(OUT_DIR, 'syllabus-data.json')}")
+    print(f"Done: {len(available)} levels, {sum(i['days'] for i in all_levels_info)} day-sections, {sum(i['items'] for i in all_levels_info)} items.")
 
 
 if __name__ == "__main__":
